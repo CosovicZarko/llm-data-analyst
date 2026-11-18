@@ -2,7 +2,7 @@
 
 A data analysis application powered by a fine-tuned Qwen3-4B model that converts natural-language questions into SQL queries and executes them to return results.
 
-**[Live Demo](https://alleged-pharmacy-governmental-exactly.trycloudflare.com/)**
+**[Live Demo](https://signature-formal-tampa-views.trycloudflare.com)**
 
 ## Features
 
