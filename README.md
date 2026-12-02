@@ -2,7 +2,7 @@
 
 A data analysis application powered by a fine-tuned Qwen3-4B model that converts natural-language questions into SQL queries and executes them to return results.
 
-**[Live Demo](https://ministry-jill-dock-believe.trycloudflare.com/)**
+**[Live Demo](https://industrial-boundary-affects-automotive.trycloudflare.com/)**
 
 ## Features
 
